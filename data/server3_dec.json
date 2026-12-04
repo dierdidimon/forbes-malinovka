@@ -172,6 +172,194 @@
       ],
       "businesses": [],
       "phones": []
+    },
+    {
+      "nick": "Fukushima_Flatline",
+      "server": 3,
+      "cars": [
+        {
+          "type": "std",
+          "name": "Велосипед Giant",
+          "plate": "X295EP",
+          "gosCena": 9999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "LADA Priora Oper",
+          "plate": "P758YX",
+          "fixPrice": 3000000
+        },
+        {
+          "type": "std",
+          "name": "Honda CBR 500R",
+          "plate": "Y431PM",
+          "gosCena": 2499999,
+          "tuning": 155833
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Malpool",
+          "plate": "A507XT",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Toyota Altezza",
+          "plate": "O361HC",
+          "gosCena": 899999,
+          "tuning": 626250
+        },
+        {
+          "type": "std",
+          "name": "RAM 1500 TRX",
+          "plate": "P150AM",
+          "gosCena": 1599999,
+          "tuning": 1148000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M4 (G82)",
+          "plate": "M101MM",
+          "fixPrice": 7000000,
+          "platePrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "Man TGS (41.640 8x8)",
+          "plate": "C460HX",
+          "fixPrice": 7000000
+        },
+        {
+          "type": "fix",
+          "name": "Bugatti Chiron (I)",
+          "plate": "A590TX",
+          "fixPrice": 20000000
+        },
+        {
+          "type": "std",
+          "name": "Mercedes-Benz C63 W204",
+          "plate": "H540TE",
+          "gosCena": 1099999,
+          "tuning": 473000
+        },
+        {
+          "type": "std",
+          "name": "Mercedes-Benz E190",
+          "plate": "C021OE",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "SAAB 92HK",
+          "plate": "K527EP",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Volvo 850 GLT (I)",
+          "plate": "—",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Volvo 850 GLT (I)",
+          "plate": "—",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Мотоблок",
+          "plate": "X192PT",
+          "gosCena": 22999,
+          "tuning": 45000
+        },
+        {
+          "type": "std",
+          "name": "Subaru Forester III",
+          "plate": "K296OP",
+          "gosCena": 939999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Honda Acty Truck",
+          "plate": "Y427KH",
+          "gosCena": 359999,
+          "tuning": 376700
+        },
+        {
+          "type": "std",
+          "name": "Lexus IS350",
+          "plate": "P715MH",
+          "gosCena": 1599999,
+          "tuning": 993750
+        },
+        {
+          "type": "std",
+          "name": "Honda Acty Truck",
+          "plate": "X182KE",
+          "gosCena": 359999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Honda Acty Truck",
+          "plate": "Y298PH",
+          "gosCena": 359999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "GMC Vandura",
+          "plate": "—",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Cadillac CT5-V Blackwing",
+          "plate": "C096BX",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV",
+          "plate": "—",
+          "gosCena": 499999,
+          "tuning": 100000
+        }
+      ],
+      "houses": [],
+      "skins": [
+        {
+          "name": "Скуф",
+          "price": 800000
+        },
+        {
+          "name": "Шофер М",
+          "price": 3500000
+        },
+        {
+          "name": "Дрифтер.М",
+          "price": 1000000
+        },
+        {
+          "name": "Абибас",
+          "price": 200000
+        },
+        {
+          "name": "Хантер",
+          "price": 1000000
+        }
+      ],
+      "businesses": [],
+      "phones": []
     }
   ]
 }
