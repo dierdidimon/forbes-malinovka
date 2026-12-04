@@ -153,6 +153,25 @@
         }
       ],
       "phones": []
+    },
+    {
+      "nick": "Nursik_Shadsky",
+      "server": 3,
+      "cars": [],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 149999
+        }
+      ],
+      "skins": [
+        {
+          "name": "Гидеон",
+          "price": 20000000
+        }
+      ],
+      "businesses": [],
+      "phones": []
     }
   ]
 }
