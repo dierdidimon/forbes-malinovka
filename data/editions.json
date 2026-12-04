@@ -5,6 +5,18 @@
       "file": "redaktsiya_19.json"
     },
     {
+      "label": "2 сервер (декабрь)",
+      "file": "server2_dec.json"
+    },
+    {
+      "label": "3 сервер (декабрь)",
+      "file": "server3_dec.json"
+    },
+    {
+      "label": "4 сервер (декабрь)",
+      "file": "server4_dec.json"
+    },
+    {
       "label": "1 сервер — Редакция №18",
       "file": "redaktsiya_18.json"
     },

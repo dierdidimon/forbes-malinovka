@@ -1,0 +1,158 @@
+{
+  "number": "srv3_dec",
+  "title": "3 сервер (декабрь)",
+  "server": 3,
+  "base": "bazy_dec.json",
+  "date": "декабрь",
+  "players": [
+    {
+      "nick": "Kirieshka_Mladentsev",
+      "server": 3,
+      "cars": [
+        {
+          "type": "std",
+          "name": "ГАЗ 2705",
+          "plate": "—",
+          "gosCena": 119999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "ГАЗ 2705",
+          "plate": "—",
+          "gosCena": 119999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "ГАЗ 2705",
+          "plate": "—",
+          "gosCena": 119999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "BMW I4 (G26)",
+          "plate": "X795EA",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "M444EM",
+          "fixPrice": 35000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "std",
+          "name": "Ford F100 1966",
+          "plate": "M256PY",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "Y475HX",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "ВАЗ 2108",
+          "plate": "—",
+          "gosCena": 99999,
+          "tuning": 149000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Panamera Turbo (III)",
+          "plate": "—",
+          "fixPrice": 14000000
+        },
+        {
+          "type": "std",
+          "name": "BMW 320i (E36)",
+          "plate": "—",
+          "gosCena": 406999,
+          "tuning": 321833
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 918 Spyder",
+          "plate": "M918YP",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "std",
+          "name": "Honda Acty Truck",
+          "plate": "Y239EH",
+          "gosCena": 359999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "GMC Vandura",
+          "plate": "—",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV",
+          "plate": "—",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "ВАЗ 2103 (доп., вне общего списка)",
+          "plate": "—",
+          "gosCena": 99999,
+          "tuning": 604000
+        },
+        {
+          "type": "std",
+          "name": "ВАЗ 2106 (доп., вне общего списка)",
+          "plate": "—",
+          "gosCena": 99999,
+          "tuning": 159000
+        },
+        {
+          "type": "std",
+          "name": "Mercedes-Benz V-Class Forbes (доп., вне общего списка)",
+          "plate": "—",
+          "gosCena": 2249999,
+          "tuning": 0
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 2649999
+        }
+      ],
+      "skins": [
+        {
+          "name": "Хантер",
+          "price": 1000000
+        },
+        {
+          "name": "Эдуард",
+          "price": 2000000
+        },
+        {
+          "name": "Триггер",
+          "price": 16000000
+        }
+      ],
+      "businesses": [
+        {
+          "name": "Бизнес",
+          "price": 15000000
+        }
+      ],
+      "phones": []
+    }
+  ]
+}

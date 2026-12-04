@@ -1,0 +1,210 @@
+{
+  "number": "srv2_dec",
+  "title": "2 сервер (декабрь)",
+  "server": 2,
+  "base": "bazy_dec.json",
+  "date": "декабрь",
+  "players": [
+    {
+      "nick": "Adolf_Hilfiger",
+      "server": 2,
+      "cars": [
+        {
+          "type": "fix",
+          "name": "УАЗ Hunter (п)",
+          "plate": "X786MC",
+          "fixPrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "Ducati 1199 Panigale",
+          "plate": "K572AC",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "Bentley Continental GT (II)",
+          "plate": "H094KT",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Semi",
+          "plate": "X871OK",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Maybach S650 Pullman",
+          "plate": "T000OP",
+          "fixPrice": 17000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "std",
+          "name": "Jaguar XF RS (II)",
+          "plate": "C897EM",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Aston Martin DB11",
+          "plate": "A307TH",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Trident Vessel Sedan",
+          "plate": "M421YK",
+          "gosCena": 339999,
+          "tuning": 231400
+        },
+        {
+          "type": "std",
+          "name": "Jaguar XF RS (II)",
+          "plate": "X321MY",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "Y617HO",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "E503KP",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "KREWETKA Hercules 4x2 (без КП)",
+          "plate": "—",
+          "gosCena": 359999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Jaguar XF RS (II)",
+          "plate": "K079PX",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 Compact",
+          "plate": "C973OT",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "std",
+          "name": "Nissan 180SX",
+          "plate": "—",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "УАЗ Patriot",
+          "plate": "—",
+          "gosCena": 299999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Chevrolet Caprice (III)",
+          "plate": "—",
+          "gosCena": 299999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Toyota Avensis II",
+          "plate": "A409KO",
+          "gosCena": 469999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Xiaomi SU7 Max",
+          "plate": "T560OX",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "std",
+          "name": "Hummer H2",
+          "plate": "M849PH",
+          "gosCena": 1049999,
+          "tuning": 0
+        }
+      ],
+      "houses": [],
+      "skins": [
+        {
+          "name": "Эдгар",
+          "price": 8000000
+        },
+        {
+          "name": "Сплит",
+          "price": 7000000
+        },
+        {
+          "name": "Шофер М",
+          "price": 3500000
+        }
+      ],
+      "businesses": [],
+      "phones": []
+    },
+    {
+      "nick": "Marck_Sharipov",
+      "server": 2,
+      "cars": [
+        {
+          "type": "std",
+          "name": "АЗЛК 407",
+          "plate": "Y410BO",
+          "gosCena": 399999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Suzuki Cappuccino",
+          "plate": "A941PO",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV",
+          "plate": "C084AO",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV",
+          "plate": "T715PE",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "AMC Gremlin X",
+          "plate": "T895AO",
+          "gosCena": 339999,
+          "tuning": 0
+        }
+      ],
+      "houses": [],
+      "skins": [],
+      "businesses": [],
+      "phones": []
+    }
+  ]
+}

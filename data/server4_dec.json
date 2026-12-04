@@ -1,0 +1,317 @@
+{
+  "number": "srv4_dec",
+  "title": "4 сервер (декабрь)",
+  "server": 4,
+  "base": "bazy_dec.json",
+  "date": "декабрь",
+  "players": [
+    {
+      "nick": "Ulyana_Witch",
+      "server": 4,
+      "cars": [
+        {
+          "type": "std",
+          "name": "Велосипед Giant",
+          "plate": "—",
+          "gosCena": 9999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Toyota Supra V (A90)",
+          "plate": "X627BK",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M8 I (F93)",
+          "plate": "O624TY",
+          "fixPrice": 8000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 Targa 4S (992) (Rossler Mirage Targa 4S VII)",
+          "plate": "O783KM",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5 G90",
+          "plate": "C008EX",
+          "fixPrice": 25000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model S Plaid",
+          "plate": "C003EX",
+          "fixPrice": 25000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "std",
+          "name": "SAAB 92HK",
+          "plate": "P829AE",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Bentley Flying Spur Mansory",
+          "plate": "E942TA",
+          "fixPrice": 20000000
+        },
+        {
+          "type": "fix",
+          "name": "Aston Martin DB11",
+          "plate": "A724XY",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Aston Martin Cygnet V8 (I)",
+          "plate": "—",
+          "gosCena": 1099999,
+          "tuning": 175000
+        },
+        {
+          "type": "fix",
+          "name": "BMW X7 M50i (G07)",
+          "plate": "H902OE",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Local Motors Rally Fighter",
+          "plate": "—",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "GMC Vandura",
+          "plate": "—",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Cadillac CT5-V Blackwing",
+          "plate": "—",
+          "gosCena": 1599999,
+          "tuning": 320000
+        },
+        {
+          "type": "std",
+          "name": "Jaguar XK (II)",
+          "plate": "—",
+          "gosCena": 2499999,
+          "tuning": 1916667
+        },
+        {
+          "type": "std",
+          "name": "GMC Vandura (без КП)",
+          "plate": "—",
+          "gosCena": 1099999,
+          "tuning": 0
+        }
+      ],
+      "houses": [],
+      "skins": [
+        {
+          "name": "Элена",
+          "price": 5000000
+        },
+        {
+          "name": "Беладонна",
+          "price": 4000000
+        },
+        {
+          "name": "Майя",
+          "price": 9000000
+        },
+        {
+          "name": "Злата",
+          "price": 15000000
+        },
+        {
+          "name": "Лилит",
+          "price": 13000000
+        },
+        {
+          "name": "Роза",
+          "price": 13000000
+        },
+        {
+          "name": "Стелла",
+          "price": 3000000
+        },
+        {
+          "name": "Мелани",
+          "price": 2000000
+        },
+        {
+          "name": "Мелани",
+          "price": 2000000
+        },
+        {
+          "name": "Валерия",
+          "price": 2500000
+        },
+        {
+          "name": "Феникс",
+          "price": 1500000
+        },
+        {
+          "name": "Мира",
+          "price": 4000000
+        },
+        {
+          "name": "Рэйвен",
+          "price": 1500000
+        },
+        {
+          "name": "Лия",
+          "price": 2000000
+        },
+        {
+          "name": "Вика",
+          "price": 800000
+        },
+        {
+          "name": "Пинк",
+          "price": 800000
+        },
+        {
+          "name": "Мери",
+          "price": 1000000
+        },
+        {
+          "name": "Миллениум Ж",
+          "price": 700000
+        },
+        {
+          "name": "Эйприл",
+          "price": 250000
+        },
+        {
+          "name": "Дженнифер",
+          "price": 200000
+        },
+        {
+          "name": "Кортни",
+          "price": 500000
+        },
+        {
+          "name": "Лагуна",
+          "price": 200000
+        },
+        {
+          "name": "Эми",
+          "price": 49999
+        },
+        {
+          "name": "Аврора",
+          "price": 800000
+        },
+        {
+          "name": "Китти",
+          "price": 500000
+        },
+        {
+          "name": "Дрифтер.Ж",
+          "price": 1000000
+        },
+        {
+          "name": "Алиса",
+          "price": 3000000
+        },
+        {
+          "name": "Нокс",
+          "price": 2000000
+        },
+        {
+          "name": "Ванесса",
+          "price": 499999
+        },
+        {
+          "name": "Вероника",
+          "price": 599999
+        },
+        {
+          "name": "Фрэнки",
+          "price": 15000000
+        },
+        {
+          "name": "Беретта",
+          "price": 2000000
+        },
+        {
+          "name": "Диана",
+          "price": 1000000
+        },
+        {
+          "name": "Нитра",
+          "price": 6000000
+        },
+        {
+          "name": "Лада",
+          "price": 5000000
+        },
+        {
+          "name": "Руби",
+          "price": 8500000
+        },
+        {
+          "name": "Маргарет",
+          "price": 8000000
+        },
+        {
+          "name": "Агата",
+          "price": 5000000
+        },
+        {
+          "name": "Госпожа Мороз",
+          "price": 500000
+        },
+        {
+          "name": "Фелиция",
+          "price": 8000000
+        },
+        {
+          "name": "Белла",
+          "price": 99999
+        },
+        {
+          "name": "Абри",
+          "price": 119999
+        },
+        {
+          "name": "Майки",
+          "price": 199999
+        },
+        {
+          "name": "Анора",
+          "price": 5000000
+        },
+        {
+          "name": "Маргарита",
+          "price": 2000000
+        },
+        {
+          "name": "Аврелия",
+          "price": 300000
+        },
+        {
+          "name": "Чертовка",
+          "price": 8000000
+        },
+        {
+          "name": "Снежная Королева",
+          "price": 500000
+        }
+      ],
+      "businesses": [],
+      "phones": []
+    }
+  ]
+}
