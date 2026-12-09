@@ -1063,6 +1063,155 @@
           "price": 20000000
         }
       ]
+    },
+    {
+      "nick": "Kot_Kotovich",
+      "server": 4,
+      "cars": [
+        {
+          "type": "fix",
+          "name": "Local Motors Rally Fighter",
+          "plate": "X751TM",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "Kenworth W900",
+          "plate": "E402XO",
+          "fixPrice": 60000000
+        },
+        {
+          "type": "fix",
+          "name": "Peterbilt 389",
+          "plate": "C130HO",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "X159AM",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "fix",
+          "name": "ГАЗ 21",
+          "plate": "T168MB",
+          "fixPrice": 2000000
+        },
+        {
+          "type": "fix",
+          "name": "Ferrari Monza SP",
+          "plate": "Y283XE",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Zetros 8x8",
+          "plate": "T752AB",
+          "fixPrice": 40000000
+        },
+        {
+          "type": "fix",
+          "name": "Czinger 21C VMax",
+          "plate": "K094BT",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Ford GT II",
+          "plate": "Y725KX",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz AMG One",
+          "plate": "B935KO",
+          "fixPrice": 25000000
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 149999
+        }
+      ],
+      "skins": [
+        {
+          "name": "Картер",
+          "price": 21000000
+        }
+      ],
+      "businesses": [],
+      "phones": []
+    },
+    {
+      "nick": "Maksim_Astronaut",
+      "server": 4,
+      "cars": [
+        {
+          "type": "fix",
+          "name": "Dodge Challenger SRT Demon III",
+          "plate": "Y174BH",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model X",
+          "plate": "X042XX",
+          "fixPrice": 15000000,
+          "platePrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Zetros 8x8",
+          "plate": "X825PK",
+          "fixPrice": 40000000
+        },
+        {
+          "type": "std",
+          "name": "Aston Martin Cygnet V8 (I)",
+          "plate": "E941OM",
+          "gosCena": 1099999,
+          "tuning": 1509500
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Panamera Turbo (III)",
+          "plate": "P806XB",
+          "fixPrice": 14000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 Compact",
+          "plate": "T951PO",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "std",
+          "name": "Porsche 959",
+          "plate": "K306HM",
+          "gosCena": 1099999,
+          "tuning": 1575500
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 6000000
+        }
+      ],
+      "skins": [
+        {
+          "name": "Апекс",
+          "price": 7000000
+        },
+        {
+          "name": "Шофер М",
+          "price": 3500000
+        }
+      ],
+      "businesses": [],
+      "phones": []
     }
   ]
 }
