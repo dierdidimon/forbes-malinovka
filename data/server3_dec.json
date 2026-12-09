@@ -360,6 +360,833 @@
       ],
       "businesses": [],
       "phones": []
+    },
+    {
+      "nick": "Katana_Flatline",
+      "server": 3,
+      "cars": [
+        {
+          "type": "fix",
+          "name": "Велосипед Giant (цветной)",
+          "plate": "Y346OK",
+          "fixPrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "Велосипед Giant (цветной)",
+          "plate": "P109OX",
+          "fixPrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "LADA Priora Oper",
+          "plate": "P182OX",
+          "fixPrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Праздничный Audi A5 I (8T)",
+          "plate": "B184EC",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz CLS 63 AMG",
+          "plate": "M111PA",
+          "fixPrice": 22000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini LM002",
+          "plate": "O038BT",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 R VII (991) (Rossler Mirage R VII)",
+          "plate": "A911CY",
+          "fixPrice": 7000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Scania R730",
+          "plate": "C730KA",
+          "fixPrice": 8000000
+        },
+        {
+          "type": "fix",
+          "name": "Volkswagen Beetle Harlekin",
+          "plate": "H704EA",
+          "fixPrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "Ford F-350 XIV",
+          "plate": "Y241AK",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "Acura NSX I",
+          "plate": "A923BT",
+          "fixPrice": 10000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW S1000",
+          "plate": "Y967KX",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "ВАЗ 2113 (п)",
+          "plate": "A013AA",
+          "fixPrice": 500000,
+          "platePrice": 2500000
+        },
+        {
+          "type": "fix",
+          "name": "ВАЗ 2113 (п)",
+          "plate": "P917AB",
+          "fixPrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini Huracan",
+          "plate": "A123CY",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Malpool",
+          "plate": "M608HK",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz S63 (C217)",
+          "plate": "H746CO",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5CS (F90)",
+          "plate": "M555EM",
+          "fixPrice": 40000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "std",
+          "name": "BMW Z4 (E86)",
+          "plate": "O659CA",
+          "gosCena": 499999,
+          "tuning": 210000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model 3",
+          "plate": "Y653CA",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz C43 AMG (W206)",
+          "plate": "A863HY",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Taycan Turbo S (Rossler Taran Turbo S)",
+          "plate": "O014BB",
+          "fixPrice": 35000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Audi Sport Quattro S1",
+          "plate": "B129CM",
+          "fixPrice": 2000000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model Y",
+          "plate": "A356KE",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Fiat 124",
+          "plate": "K735EC",
+          "gosCena": 359999,
+          "tuning": 878800
+        },
+        {
+          "type": "fix",
+          "name": "Ducati Panigale ECO PRO",
+          "plate": "P365XA",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW i8",
+          "plate": "A890HO",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Lada Revolution (RS2)",
+          "plate": "X490KB",
+          "gosCena": 1099999,
+          "tuning": 477500
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Cybertruck",
+          "plate": "M051MA",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Праздничный ВАЗ 2105*",
+          "plate": "T567CY",
+          "fixPrice": 2000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M3 (G80)",
+          "plate": "M430XK",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Bugatti Chiron (I)",
+          "plate": "T046YB",
+          "fixPrice": 20000000
+        },
+        {
+          "type": "fix",
+          "name": "Праздничный ГАЗ-1945*",
+          "plate": "B654MK",
+          "fixPrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "X006OX",
+          "fixPrice": 35000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Lexus IS 250 (XE20)",
+          "plate": "—",
+          "fixPrice": 700000
+        },
+        {
+          "type": "std",
+          "name": "Plymouth Prowler",
+          "plate": "T120XB",
+          "gosCena": 1099999,
+          "tuning": 588000
+        },
+        {
+          "type": "std",
+          "name": "Dodge Charger (VII)",
+          "plate": "M035YX",
+          "gosCena": 1599999,
+          "tuning": 863000
+        },
+        {
+          "type": "fix",
+          "name": "Harley Davidson XL883N",
+          "plate": "P925OM",
+          "fixPrice": 2500000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model X",
+          "plate": "K520OT",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model S Plaid",
+          "plate": "T001OK",
+          "fixPrice": 25000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Volvo Crimson Knight",
+          "plate": "M052MM",
+          "fixPrice": 70000000,
+          "platePrice": 1000000
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "Y785TK",
+          "gosCena": 499999,
+          "tuning": 426250
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Maybach S650 Pullman",
+          "plate": "C641EY",
+          "fixPrice": 17000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW 7-series (G70)",
+          "plate": "M012YP",
+          "fixPrice": 12000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Panamera Turbo (III)",
+          "plate": "—",
+          "fixPrice": 14000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 Compact",
+          "plate": "M604EA",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "std",
+          "name": "Mitsubishi Galant VIII",
+          "plate": "—",
+          "gosCena": 358999,
+          "tuning": 615720
+        },
+        {
+          "type": "fix",
+          "name": "Xiaomi SU7 Max",
+          "plate": "A408KY",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "fix",
+          "name": "Honda 2&4",
+          "plate": "B579EX",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "std",
+          "name": "Honda Acty Truck",
+          "plate": "Y932KA",
+          "gosCena": 359999,
+          "tuning": 302700
+        },
+        {
+          "type": "std",
+          "name": "BMW X5 I (E53)",
+          "plate": "—",
+          "gosCena": 999999,
+          "tuning": 511250
+        },
+        {
+          "type": "fix",
+          "name": "Rezvani Vengeance (вне общего списка, паспорт есть)",
+          "plate": "H873AE",
+          "fixPrice": 35000000
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 6000000
+        }
+      ],
+      "skins": [
+        {
+          "name": "Сплит",
+          "price": 7000000
+        },
+        {
+          "name": "Драйвер",
+          "price": 2000000
+        },
+        {
+          "name": "Абибас",
+          "price": 200000
+        },
+        {
+          "name": "Тонино",
+          "price": 3000000
+        },
+        {
+          "name": "Дед Мороз (2022)",
+          "price": 1500000
+        },
+        {
+          "name": "Картер",
+          "price": 21000000
+        },
+        {
+          "name": "Декстер",
+          "price": 5000000
+        },
+        {
+          "name": "Мрак",
+          "price": 11000000
+        },
+        {
+          "name": "Хантер",
+          "price": 1000000
+        },
+        {
+          "name": "Джонгук",
+          "price": 500000
+        },
+        {
+          "name": "Гертруд",
+          "price": 3500000
+        }
+      ],
+      "businesses": [
+        {
+          "name": "Бизнес",
+          "price": 70000000
+        }
+      ],
+      "phones": []
+    },
+    {
+      "nick": "Barash_Bakara",
+      "server": 3,
+      "cars": [
+        {
+          "type": "std",
+          "name": "МТЗ 80",
+          "plate": "—",
+          "gosCena": 129999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Toyota LC200 (2015) (п)",
+          "plate": "X333AM",
+          "fixPrice": 10000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz CLS 63 AMG",
+          "plate": "B023OY",
+          "fixPrice": 22000000
+        },
+        {
+          "type": "fix",
+          "name": "Dodge Challenger SRT Demon III",
+          "plate": "M228OE",
+          "fixPrice": 5000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "РАФ 2203",
+          "plate": "H316OC",
+          "fixPrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Brabus 700",
+          "plate": "E111KX",
+          "fixPrice": 25000000,
+          "platePrice": 4000000
+        },
+        {
+          "type": "std",
+          "name": "Toyota Alphard (II)",
+          "plate": "A197ET",
+          "gosCena": 949999,
+          "tuning": 308750
+        },
+        {
+          "type": "std",
+          "name": "BMW 735Li (E32)",
+          "plate": "B407OM",
+          "gosCena": 339999,
+          "tuning": 45000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5CS (F90)",
+          "plate": "B999OY",
+          "fixPrice": 40000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5CS (F90)",
+          "plate": "C888KP",
+          "fixPrice": 40000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes Benz Brabus 900 Rocket",
+          "plate": "A888YE",
+          "fixPrice": 30000000,
+          "platePrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW XM",
+          "plate": "O080BO",
+          "fixPrice": 20000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Maybach GLS 600",
+          "plate": "O150XA",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "std",
+          "name": "Renault Twizy (I)",
+          "plate": "H614YT",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "P333PP",
+          "fixPrice": 35000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "E999EE",
+          "fixPrice": 35000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Zetros 8x8",
+          "plate": "K625AE",
+          "fixPrice": 40000000
+        },
+        {
+          "type": "std",
+          "name": "Mercedes-Benz G500 (W463)",
+          "plate": "P429OC",
+          "gosCena": 359999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "SAAB 92HK (Покраска: Скуби-Ду)",
+          "plate": "B634XP",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "std",
+          "name": "SAAB 92HK",
+          "plate": "C643EB",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "SAAB 92HK",
+          "plate": "B640MY",
+          "gosCena": 1099999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Volvo Crimson Knight",
+          "plate": "H164KB",
+          "fixPrice": 70000000
+        },
+        {
+          "type": "std",
+          "name": "VOLNA Nord URB",
+          "plate": "C580TK",
+          "gosCena": 299999,
+          "tuning": 75000
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "A715MH",
+          "gosCena": 499999,
+          "tuning": 333750
+        },
+        {
+          "type": "std",
+          "name": "Trident Vessel Sedan",
+          "plate": "Y709BA",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Porsche 911 Compact",
+          "plate": "T354OC",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW X7 M50i (G07)",
+          "plate": "X700OX",
+          "fixPrice": 25000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "std",
+          "name": "Кубань ПА1 (без паспорта)",
+          "plate": "C047HT",
+          "gosCena": 99999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "СМЗ С-3Д (без паспорта)",
+          "plate": "H702KE",
+          "gosCena": 26999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Panamera Turbo (III)",
+          "plate": "O574BC",
+          "fixPrice": 14000000
+        },
+        {
+          "type": "fix",
+          "name": "Toyota GR",
+          "plate": "C680PM",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Ford F650 Super Duty",
+          "plate": "Y156EK",
+          "fixPrice": 20000000
+        },
+        {
+          "type": "fix",
+          "name": "Ford F-350 XIV (вне общего списка)",
+          "plate": "T536KO",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "std",
+          "name": "Mercedes-Benz V-Class Forbes (вне общего списка)",
+          "plate": "—",
+          "gosCena": 2249999,
+          "tuning": 1037500
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 45000000
+        }
+      ],
+      "skins": [
+        {
+          "name": "Мор",
+          "price": 4000000
+        },
+        {
+          "name": "Архип",
+          "price": 5000000
+        },
+        {
+          "name": "Клоун Парень",
+          "price": 1500000
+        },
+        {
+          "name": "Эдгар",
+          "price": 8000000
+        },
+        {
+          "name": "Картер",
+          "price": 21000000
+        },
+        {
+          "name": "Акира",
+          "price": 9000000
+        },
+        {
+          "name": "Дракула",
+          "price": 2000000
+        },
+        {
+          "name": "Шурик",
+          "price": 1500000
+        }
+      ],
+      "businesses": [
+        {
+          "name": "Бизнес",
+          "price": 45000000
+        }
+      ],
+      "phones": [
+        {
+          "name": "Симка",
+          "price": 50000000
+        }
+      ]
+    },
+    {
+      "nick": "Fenrin_Starfall",
+      "server": 3,
+      "cars": [
+        {
+          "type": "std",
+          "name": "BMW M5 IV (E60) [Обычный]",
+          "plate": "M005EH",
+          "gosCena": 2499999,
+          "tuning": 1838333,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz CLS 63 AMG",
+          "plate": "H555AT",
+          "fixPrice": 22000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW X6M (G06)",
+          "plate": "C064EX",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Audi A4 allroad quattro (= Audi A4 allroad (B8))",
+          "plate": "A002EE",
+          "fixPrice": 1000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Audi RS7 (4K)",
+          "plate": "C005EX",
+          "fixPrice": 12000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini Huracan",
+          "plate": "T130KX",
+          "fixPrice": 15000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M3 III (E46)",
+          "plate": "B342XP",
+          "fixPrice": 2000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz C43 AMG (W206)",
+          "plate": "X305YO",
+          "fixPrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "Ford GT II",
+          "plate": "A001EP",
+          "fixPrice": 15000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Ferrari SF90 Stradale",
+          "plate": "T090TT",
+          "fixPrice": 20000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M4 (G82)",
+          "plate": "H004AT",
+          "fixPrice": 7000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW I4 (G26)",
+          "plate": "H001AT",
+          "fixPrice": 3500000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW XM",
+          "plate": "K100YK",
+          "fixPrice": 20000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M3 (G80)",
+          "plate": "O002OP",
+          "fixPrice": 6000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Semi",
+          "plate": "B714CY",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "fix",
+          "name": "Zeekr 001",
+          "plate": "X001AX",
+          "fixPrice": 5000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz GLC 43 (C254)",
+          "plate": "H631OM",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "std",
+          "name": "MINI Cooper S II",
+          "plate": "H905OM",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Suzuki Cappuccino",
+          "plate": "X841TK",
+          "gosCena": 339999,
+          "tuning": 0
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 6000000
+        }
+      ],
+      "skins": [
+        {
+          "name": "Дрифтер.М",
+          "price": 1000000
+        }
+      ],
+      "businesses": [],
+      "phones": []
     }
   ]
 }

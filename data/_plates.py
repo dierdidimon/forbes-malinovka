@@ -58,7 +58,7 @@ def features(pl):
     elif d[0] == d[2]: f.append('палиндром')
     if len(set(e)) == 1: f.append('двойные буквы в конце')
     if a == e[0] == e[1]: f.append('три одинаковые буквы')
-    if a + e in ('BOP', 'AAA', 'AMP', 'OKO', 'OOM') or e == 'KX': f.append('топ-буквы')  # ОМ — донат только как О…ОМ
+    if a + e in ('BOP', 'AAA', 'AMP', 'OKO', 'OOM') or a + e == 'EKX': f.append('топ-буквы')  # ОМ — донат только как О…ОМ; КХ — только Е…КХ
     return f
 
 if __name__ == '__main__':
