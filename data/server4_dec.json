@@ -985,6 +985,75 @@
         }
       ],
       "phones": []
+    },
+    {
+      "nick": "Saymon_Andeground",
+      "server": 4,
+      "cars": [
+        {
+          "type": "std",
+          "name": "Велосипед Giant",
+          "plate": "—",
+          "gosCena": 9999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5CS (F90)",
+          "plate": "X666AM",
+          "fixPrice": 40000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini Urus",
+          "plate": "P000YC",
+          "fixPrice": 17000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Maybach GLS 600",
+          "plate": "X777EP",
+          "fixPrice": 30000000,
+          "platePrice": 3000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz Brabus XLP 900 6x6",
+          "plate": "A111YE",
+          "fixPrice": 45000000,
+          "platePrice": 4000000
+        },
+        {
+          "type": "fix",
+          "name": "Rezvani Vengeance",
+          "plate": "P002YC",
+          "fixPrice": 35000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Bugatti Divo (I)",
+          "plate": "X044XX",
+          "fixPrice": 40000000,
+          "platePrice": 1000000
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 25000000
+        }
+      ],
+      "skins": [],
+      "businesses": [],
+      "phones": [
+        {
+          "name": "Сим-карта",
+          "price": 20000000
+        }
+      ]
     }
   ]
 }
