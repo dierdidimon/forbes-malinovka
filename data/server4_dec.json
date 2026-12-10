@@ -1212,6 +1212,383 @@
       ],
       "businesses": [],
       "phones": []
+    },
+    {
+      "nick": "Tati_Andeground",
+      "server": 4,
+      "cars": [
+        {
+          "type": "fix",
+          "name": "Lamborghini Huracan",
+          "plate": "X228YP",
+          "fixPrice": 15000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW X6M (G06)",
+          "plate": "X195KA",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Audi RS7 (4K)",
+          "plate": "Y789AK",
+          "fixPrice": 12000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M8 I (F93)",
+          "plate": "C605AX",
+          "fixPrice": 8000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes Benz Brabus 900 Rocket",
+          "plate": "C900EX",
+          "fixPrice": 30000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5CS (F90)",
+          "plate": "C067BO",
+          "fixPrice": 40000000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini Urus",
+          "plate": "P111YC",
+          "fixPrice": 17000000,
+          "platePrice": 1500000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M3 (G80)",
+          "plate": "T034EP",
+          "fixPrice": 6000000
+        },
+        {
+          "type": "fix",
+          "name": "Lamborghini Aventador Ultimate",
+          "plate": "T009OP",
+          "fixPrice": 15000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Nissan GT-R I (Nismo)",
+          "plate": "C050CY",
+          "fixPrice": 10000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Tesla Model S Plaid",
+          "plate": "T048EC",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW M5 G90",
+          "plate": "M050YP",
+          "fixPrice": 25000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "std",
+          "name": "Renault Twizy (I)",
+          "plate": "------",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Brabus R900 AMG GT63S",
+          "plate": "B593YE",
+          "fixPrice": 30000000
+        },
+        {
+          "type": "fix",
+          "name": "Bentley Flying Spur Mansory",
+          "plate": "------",
+          "fixPrice": 20000000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz AMG One",
+          "plate": "B082OC",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Новогодняя игрушка Москвич",
+          "plate": "Y802HB",
+          "fixPrice": 2000000
+        },
+        {
+          "type": "fix",
+          "name": "Koenigsegg Gemera",
+          "plate": "K313KK",
+          "fixPrice": 25000000,
+          "platePrice": 1000000
+        },
+        {
+          "type": "fix",
+          "name": "Zenvo TSR-S",
+          "plate": "P158BK",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "Mercedes-Benz G63 6x6",
+          "plate": "B827PY",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "fix",
+          "name": "BMW 7-series (G70)",
+          "plate": "K612TO",
+          "fixPrice": 12000000
+        },
+        {
+          "type": "fix",
+          "name": "Porsche Panamera Turbo (III)",
+          "plate": "X024AM",
+          "fixPrice": 14000000
+        },
+        {
+          "type": "fix",
+          "name": "Bugatti Divo (I)",
+          "plate": "T009AT",
+          "fixPrice": 40000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "fix",
+          "name": "Zeekr 9x",
+          "plate": "M006PP",
+          "fixPrice": 30000000,
+          "platePrice": 500000
+        },
+        {
+          "type": "std",
+          "name": "Suzuki Cappuccino (без паспорта, гос)",
+          "plate": "------",
+          "gosCena": 339999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lexus IS350",
+          "plate": "E049PX",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Audi RS3 (8Y)",
+          "plate": "------",
+          "fixPrice": 3500000
+        },
+        {
+          "type": "fix",
+          "name": "Brabus Crawler 4x4",
+          "plate": "------",
+          "fixPrice": 35000000
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV #1 (без паспорта, гос)",
+          "plate": "------",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Cadillac CT5-V Blackwing (без паспорта, гос)",
+          "plate": "------",
+          "gosCena": 1599999,
+          "tuning": 0
+        },
+        {
+          "type": "std",
+          "name": "Lincoln Continental Mark IV #2 (без паспорта, гос)",
+          "plate": "------",
+          "gosCena": 499999,
+          "tuning": 0
+        },
+        {
+          "type": "fix",
+          "name": "Rivian R1S",
+          "plate": "------",
+          "fixPrice": 5000000
+        },
+        {
+          "type": "fix",
+          "name": "Toyota GR (вне общего списка)",
+          "plate": "E015OK",
+          "fixPrice": 25000000
+        },
+        {
+          "type": "fix",
+          "name": "Rezvani Vengeance (вне общего списка)",
+          "plate": "P001YC",
+          "fixPrice": 35000000,
+          "platePrice": 500000
+        }
+      ],
+      "houses": [
+        {
+          "name": "Дом",
+          "price": 10000000
+        }
+      ],
+      "businesses": [
+        {
+          "name": "Бизнес",
+          "price": 40000000
+        }
+      ],
+      "phones": [],
+      "skins": [
+        {
+          "name": "Роза",
+          "price": 13000000
+        },
+        {
+          "name": "Белладонна",
+          "price": 4000000
+        },
+        {
+          "name": "Тяжелый Люкс Ж",
+          "price": 5000000
+        },
+        {
+          "name": "Амалия",
+          "price": 4000000
+        },
+        {
+          "name": "Элена",
+          "price": 5000000
+        },
+        {
+          "name": "Майя",
+          "price": 9000000
+        },
+        {
+          "name": "Дива",
+          "price": 5000000
+        },
+        {
+          "name": "Валерия",
+          "price": 2500000
+        },
+        {
+          "name": "Стелла",
+          "price": 3000000
+        },
+        {
+          "name": "Мелани",
+          "price": 2000000
+        },
+        {
+          "name": "Лия",
+          "price": 2000000
+        },
+        {
+          "name": "Феникс",
+          "price": 1500000
+        },
+        {
+          "name": "Мира",
+          "price": 4000000
+        },
+        {
+          "name": "Рэйвен",
+          "price": 1500000
+        },
+        {
+          "name": "Аврора",
+          "price": 800000
+        },
+        {
+          "name": "Джинкс",
+          "price": 6000000
+        },
+        {
+          "name": "Дженни",
+          "price": 400000
+        },
+        {
+          "name": "Дрифтер.Ж",
+          "price": 1000000
+        },
+        {
+          "name": "Шофер Ж",
+          "price": 3500000
+        },
+        {
+          "name": "Дана",
+          "price": 200000
+        },
+        {
+          "name": "Бьянка",
+          "price": 4000000
+        },
+        {
+          "name": "Фрэнки",
+          "price": 15000000
+        },
+        {
+          "name": "Сайя",
+          "price": 149999
+        },
+        {
+          "name": "Китти",
+          "price": 500000
+        },
+        {
+          "name": "Госпожа Мороз",
+          "price": 500000
+        },
+        {
+          "name": "Ванесса",
+          "price": 499999
+        },
+        {
+          "name": "Агата",
+          "price": 5000000
+        },
+        {
+          "name": "Снежная Королева",
+          "price": 500000
+        },
+        {
+          "name": "Беретта",
+          "price": 2000000
+        },
+        {
+          "name": "Вероника",
+          "price": 599999
+        },
+        {
+          "name": "Фелиция",
+          "price": 8000000
+        },
+        {
+          "name": "Борис",
+          "price": 3000000
+        },
+        {
+          "name": "Триггер",
+          "price": 16000000
+        },
+        {
+          "name": "Феликс",
+          "price": 1500000
+        }
+      ]
     }
   ]
 }
