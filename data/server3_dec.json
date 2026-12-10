@@ -1508,12 +1508,6 @@
           "name": "Mercedes-Benz Arocs (вне общего списка)",
           "plate": "X067EP*",
           "fixPrice": 45000000
-        },
-        {
-          "type": "fix",
-          "name": "Pagani Zonda (вне общего списка)",
-          "plate": "K693BT",
-          "fixPrice": 25000000
         }
       ],
       "houses": [
